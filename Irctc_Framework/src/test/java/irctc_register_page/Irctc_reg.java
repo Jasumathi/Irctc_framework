@@ -57,7 +57,8 @@ public class Irctc_reg {
 	irctcPomPage reg = new irctcPomPage(driver);
 	reg.RegisterMethod(un, fn, pwd, cnfpwd, email, mNo);
 
-	
+//	irctcPomPage reg = new irctcPomPage(driver);
+	//reg.RegisterMethod(un, fn, pwd, cnfpwd, email, mNo);
 }
 
 }
